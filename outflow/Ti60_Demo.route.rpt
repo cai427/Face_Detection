@@ -1,0 +1,71 @@
+
+Efinix FPGA Placement and Routing.
+Version: 2025.1.110 
+Date: Sat Oct 25 20:06:26 2025
+
+Copyright (C) 2013 - 2025 Efinix, Inc. All rights reserved.
+ 
+Family: Titanium 
+Device: Ti60F225
+Top-level Entity Name: Ti60_Demo
+
+
+---------- GBUFCE Assignments (begin) ----------
+
+
++---------------+----------+----------+
+|   Clock Net   | GBUFCE_X | GBUFCE_Y |
++---------------+----------+----------+
+|    clk_27m    |   218    |   163    |
+|  clk_lvds_1x  |   218    |   162    |
+|  clk_lvds_7x  |   218    |   158    |
+|   clk_pixel   |    1     |   159    |
+| clk_pixel_10x |    1     |   164    |
+|    clk_sys    |    1     |   162    |
+|   cmos_pclk   |   111    |   322    |
+|   core_clk    |   218    |   164    |
+| dsi_byteclk_i |   112    |    1     |
+| dsi_serclk_i  |   107    |    1     |
+| dsi_txcclk_i  |   108    |    1     |
+|    tac_clk    |   111    |    1     |
+|   tdqss_clk   |   110    |    1     |
+|    twd_clk    |   218    |   159    |
++---------------+----------+----------+
+
+
+----------- GBUFCE Assignments (end) ----------
+
+
+
+---------- Resource Summary (begin) ----------
+Inputs: 65 / 1703 (3.82%)
+Outputs: 481 / 2267 (21.22%)
+Global Clocks (GBUF): 14 / 32 (43.75%)
+Regional Clocks (RBUF): 0 / 32 (0.00%)
+	RBUF: Core: 0 / 16 (0.00%)
+	RBUF: Periphery: 0 / 8 (0.00%)
+	RBUF: Multi-Region: 0 / 8 (0.00%)
+XLRs: 12097 / 60800 (19.90%)
+	XLRs needed for Logic: 6079 / 60800 (10.00%)
+	XLRs needed for Logic + FF: 2082 / 60800 (3.42%)
+	XLRs needed for Adder: 1722 / 60800 (2.83%)
+	XLRs needed for Adder + FF: 193 / 60800 (0.32%)
+	XLRs needed for FF: 1528 / 60800 (2.51%)
+	XLRs needed for SRL8: 493 / 14720 (3.35%)
+	XLRs needed for SRL8+FF: 0 / 14720 (0.00%)
+	XLRs needed for Routing: 0 / 60800 (0.00%)
+Memory Blocks: 50 / 256 (19.53%)
+DSP Blocks: 7 / 160 (4.38%)
+---------- Resource Summary (end) ----------
+
+
+---------- DSP Packer Summary (begin) ----------
+
+	DSP48 blocks required to legally pack design: 7
+	DSP48 blocks recoverable by optimizing:
+		-> DSP24/12 control signals & parameters: 0
+	Best case scenario DSP count after optimizing: 7
+
+---------- DSP Packer Summary (end) ----------
+
+Elapsed time for entire flow: 0 hours 0 minutes 59 seconds
