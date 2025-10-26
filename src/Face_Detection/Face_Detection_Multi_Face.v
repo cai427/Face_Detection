@@ -1,4 +1,4 @@
-﻿`timescale 1ns/1ps
+`timescale 1ns/1ps
 
 module Face_Detection_Multi_Face_Filtered(
     input               clk_i,
@@ -258,6 +258,8 @@ always @(posedge clk_i or posedge rst_i) begin
                 skin_line_buffer_1[4], skin_line_buffer_1[3], skin_line_buffer_1[2], skin_line_buffer_1[1], skin_line_buffer_1[0],
                 skin_line_buffer_0[4], skin_line_buffer_0[3], skin_line_buffer_0[2], skin_line_buffer_0[1], skin_line_buffer_0[0]
             };
+        end else begin
+            skin_window_5x5 <= 25'b0;
         end
     end
 end
