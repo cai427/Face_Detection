@@ -1,5 +1,5 @@
 # Efinity IO Placement 
-# Interface File: E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow/Ti60_Demo.interface.csv
+# Interface File: E:/mygit/Face_Detection/outflow/Ti60_Demo.interface.csv
 # Version:        2025.1.110
 # Date:           May  7 2025
 

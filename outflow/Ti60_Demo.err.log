@@ -3396,3 +3396,2147 @@
 // Oct 25, 2025 20:05:10
 ///////////////////////////////////
 
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 21:35:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 21:40:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 21:50:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 21:54:22
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 21:57:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 22:09:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 22:20:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 22:26:42
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 22:31:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 22:57:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 23:17:43
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] non-constant loop count limit 200 exceeded (VERI-2568) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:386)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 23:34:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 23:43:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 23:49:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 25, 2025 23:54:58
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 00:02:58
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 00:07:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 00:10:56
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 00:19:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 00:26:08
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'default' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1776)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'default' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1776)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1787)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 00:26:22
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'default' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1776)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'default' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1776)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1787)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 00:28:18
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'default' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1776)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'default' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1776)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1787)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 00:28:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 11:50:40
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 11:59:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 12:10:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 12:20:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 12:27:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 12:35:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 12:41:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 12:50:09
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 12:57:09
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 13:03:31
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 13:10:58
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 13:17:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 13:32:14
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:348)
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:350)
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:925)
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:929)
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:934)
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:938)
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:941)
+[EFX-0010 VERI-ERROR] 'left_pixels' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:924)
+[EFX-0010 VERI-ERROR] 'top_pixels' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:933)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1711)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 13:39:24
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:285)
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:287)
+[EFX-0010 VERI-ERROR] 'calculate_symmetry' is already declared (VERI-1116) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:354)
+[EFX-0010 VERI-ERROR] 'max_val' is not a task (VERI-1126) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:287)
+[EFX-0010 VERI-ERROR] 'calculate_symmetry' is not valid in an expression (VERI-1130) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:412)
+[EFX-0010 VERI-ERROR] cannot assign to function name 'calculate_symmetry' from here (VERI-2270) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:412)
+[EFX-0010 VERI-ERROR] 'merge_regions' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:647)
+[EFX-0010 VERI-ERROR] 'merge_regions' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:655)
+[EFX-0010 VERI-ERROR] 'merge_regions' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:663)
+[EFX-0010 VERI-ERROR] 'merge_regions' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:671)
+[EFX-0010 VERI-ERROR] 'merge_regions' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:679)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1181)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 13:43:09
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:890)
+[EFX-0010 VERI-ERROR] 'calculate_symmetry' is already declared (VERI-1116) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:986)
+[EFX-0010 VERI-ERROR] 'calculate_symmetry' is not valid in an expression (VERI-1130) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1044)
+[EFX-0010 VERI-ERROR] cannot assign to function name 'calculate_symmetry' from here (VERI-2270) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1044)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1813)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 13:43:46
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'calculate_symmetry' is already declared (VERI-1116) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:986)
+[EFX-0010 VERI-ERROR] 'calculate_symmetry' is not valid in an expression (VERI-1130) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1044)
+[EFX-0010 VERI-ERROR] cannot assign to function name 'calculate_symmetry' from here (VERI-2270) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1044)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1813)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 13:44:27
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unresolved external task/function reference 'return' (VERI-2061) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:880)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 13:45:14
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '0' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:880)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1751)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 13:45:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 14:29:02
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 14:39:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 14:47:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 14:54:31
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 15:00:01
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 15:08:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 15:21:18
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 15:28:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 15:52:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 16:01:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 16:11:58
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 16:22:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 16:30:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 26, 2025 16:41:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 16:51:51
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:283)
+[EFX-0010 VERI-ERROR] syntax error near 'corrosion_pixel_count' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:305)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:306)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:308)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:311)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1049)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 16:52:22
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'corrosion_pixel_count' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:305)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:306)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:308)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:311)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1049)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 16:52:41
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 16:56:01
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 17:11:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 17:17:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 17:21:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 17:24:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 17:28:44
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:302)
+[EFX-0010 VERI-ERROR] syntax error near 'corrosion_pixel_count' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:325)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:326)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:328)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:331)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1065)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 17:29:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 17:45:40
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'weak_pixel_count' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:331)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:348)
+[EFX-0010 VERI-ERROR] syntax error near 'corrosion_pixel_count' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:370)
+[EFX-0010 VERI-ERROR] 'weak_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:332)
+[EFX-0010 VERI-ERROR] 'weak_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:334)
+[EFX-0010 VERI-ERROR] 'weak_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:336)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:371)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:373)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:376)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1228)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 17:49:37
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'corrosion_pixel_count' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:370)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:371)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:373)
+[EFX-0010 VERI-ERROR] 'corrosion_pixel_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:376)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1228)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 17:50:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 17:53:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 17:55:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 18:01:38
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'end' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:380)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'end' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:380)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1230)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 18:01:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 18:10:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 18:14:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 18:18:31
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 18:21:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 18:23:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 18:26:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 20:45:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 20:54:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 21:02:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 21:28:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 21:29:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 22:00:57
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:306)
+[EFX-0010 VERI-ERROR] 'y_line_buffer_1' is not a constant (VERI-1188) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:306)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1311)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 22:01:35
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'reg' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:137)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'reg' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:137)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:182)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1069)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1074)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1083)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1087)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1091)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1095)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1188)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1202)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1215)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1223)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1232)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1252)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1266)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1297)
+[EFX-0010 VERI-ERROR] 'on_face_border_0' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1304)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1312)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 22:02:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 22:05:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 22:12:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 22:54:21
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:330)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:322)
+[EFX-0010 VERI-ERROR] 'y_line_buffer_1' is not a constant (VERI-1188) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:322)
+[EFX-0010 VERI-ERROR] 'center_y' is not a constant (VERI-1188) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:325)
+[EFX-0010 VERI-ERROR] 'center_y' is not a constant (VERI-1188) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:326)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1356)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 22:56:20
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:323)
+[EFX-0010 VERI-ERROR] 'y_line_buffer_1' is not a constant (VERI-1188) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:323)
+[EFX-0010 VERI-ERROR] 'center_y' is not a constant (VERI-1188) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:326)
+[EFX-0010 VERI-ERROR] 'center_y' is not a constant (VERI-1188) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:327)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1356)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 22:57:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 22:59:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 23:05:13
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_2' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:213)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_1' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:213)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:213)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_1' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:214)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_0' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:214)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:214)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1413)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 23:07:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 23:12:44
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 23:24:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 23:39:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 23:52:12
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'smooth_face_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1286)
+[EFX-0010 VERI-ERROR] 'smooth_face_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1287)
+[EFX-0010 VERI-ERROR] 'smooth_face_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1290)
+[EFX-0010 VERI-ERROR] 'smooth_face_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1291)
+[EFX-0010 VERI-ERROR] 'smooth_face_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1294)
+[EFX-0010 VERI-ERROR] 'smooth_face_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1295)
+[EFX-0010 VERI-ERROR] 'smooth_face_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1298)
+[EFX-0010 VERI-ERROR] 'smooth_face_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1299)
+[EFX-0010 VERI-ERROR] 'smooth_face_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1306)
+[EFX-0010 VERI-ERROR] 'smooth_face_y_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1307)
+[EFX-0010 VERI-ERROR] 'smooth_face_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1310)
+[EFX-0010 VERI-ERROR] 'smooth_face_y_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1311)
+[EFX-0010 VERI-ERROR] 'smooth_face_y_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1314)
+[EFX-0010 VERI-ERROR] 'smooth_face_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1315)
+[EFX-0010 VERI-ERROR] 'smooth_face_y_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1318)
+[EFX-0010 VERI-ERROR] 'smooth_face_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1319)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1500)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 23:54:05
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 23:58:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 00:05:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 00:32:03
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 00:37:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 00:43:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 00:52:14
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 01:18:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 01:26:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 01:38:33
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:06:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:25:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:26:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:32:51
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:42:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:50:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:58:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:16:11
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:678)
+[EFX-0010 VERI-ERROR] 'width1' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:679)
+[EFX-0010 VERI-ERROR] 'height1' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:680)
+[EFX-0010 VERI-ERROR] 'width2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:681)
+[EFX-0010 VERI-ERROR] 'height2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:682)
+[EFX-0010 VERI-ERROR] 'width1' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:684)
+[EFX-0010 VERI-ERROR] 'height1' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:685)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1683)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:16:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:29:06
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'calculate_region_similarity' is already declared (VERI-1116) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1211)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1284)
+[EFX-0010 VERI-ERROR] 'find_best_region_match' is already declared (VERI-1116) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1311)
+[EFX-0010 VERI-ERROR] 'region_found' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1054)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1055)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1064)
+[EFX-0010 VERI-ERROR] 'region_found' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1065)
+[EFX-0010 VERI-ERROR] 'region_found' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1069)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1071)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1120)
+[EFX-0010 VERI-ERROR] 'region_found' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1121)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1124)
+[EFX-0010 VERI-ERROR] 'calculate_region_similarity' is not valid in an expression (VERI-1130) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1306)
+[EFX-0010 VERI-ERROR] cannot assign to function name 'calculate_region_similarity' from here (VERI-2270) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1306)
+[EFX-0010 VERI-ERROR] 'prev_region_valid_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1345)
+[EFX-0010 VERI-ERROR] 'prev_region_min_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1348)
+[EFX-0010 VERI-ERROR] 'prev_region_valid_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1357)
+[EFX-0010 VERI-ERROR] 'prev_region_min_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1360)
+[EFX-0010 VERI-ERROR] 'find_best_region_match' is not valid in an expression (VERI-1130) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1369)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:29:39
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'calculate_region_similarity' is already declared (VERI-1116) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1211)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1284)
+[EFX-0010 VERI-ERROR] 'find_best_region_match' is already declared (VERI-1116) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1311)
+[EFX-0010 VERI-ERROR] 'region_found' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1054)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1055)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1064)
+[EFX-0010 VERI-ERROR] 'region_found' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1065)
+[EFX-0010 VERI-ERROR] 'region_found' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1069)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1071)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1120)
+[EFX-0010 VERI-ERROR] 'region_found' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1121)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1124)
+[EFX-0010 VERI-ERROR] 'calculate_region_similarity' is not valid in an expression (VERI-1130) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1306)
+[EFX-0010 VERI-ERROR] cannot assign to function name 'calculate_region_similarity' from here (VERI-2270) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1306)
+[EFX-0010 VERI-ERROR] 'prev_region_valid_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1345)
+[EFX-0010 VERI-ERROR] 'prev_region_min_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1348)
+[EFX-0010 VERI-ERROR] 'prev_region_valid_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1357)
+[EFX-0010 VERI-ERROR] 'prev_region_min_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1360)
+[EFX-0010 VERI-ERROR] 'find_best_region_match' is not valid in an expression (VERI-1130) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1369)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:29:48
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'calculate_region_similarity' is already declared (VERI-1116) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1211)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1284)
+[EFX-0010 VERI-ERROR] 'find_best_region_match' is already declared (VERI-1116) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1311)
+[EFX-0010 VERI-ERROR] 'region_found' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1054)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1055)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1064)
+[EFX-0010 VERI-ERROR] 'region_found' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1065)
+[EFX-0010 VERI-ERROR] 'region_found' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1069)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1071)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1120)
+[EFX-0010 VERI-ERROR] 'region_found' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1121)
+[EFX-0010 VERI-ERROR] 'found_region' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1124)
+[EFX-0010 VERI-ERROR] 'calculate_region_similarity' is not valid in an expression (VERI-1130) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1306)
+[EFX-0010 VERI-ERROR] cannot assign to function name 'calculate_region_similarity' from here (VERI-2270) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1306)
+[EFX-0010 VERI-ERROR] 'prev_region_valid_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1345)
+[EFX-0010 VERI-ERROR] 'prev_region_min_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1348)
+[EFX-0010 VERI-ERROR] 'prev_region_valid_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1357)
+[EFX-0010 VERI-ERROR] 'prev_region_min_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1360)
+[EFX-0010 VERI-ERROR] 'find_best_region_match' is not valid in an expression (VERI-1130) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1369)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:30:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:30:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:37:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:48:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:49:53
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:383)
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:888)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1595)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_2' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_1' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_1' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_0' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] 'ones_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:889)
+[EFX-0010 VERI-ERROR] 'ones_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:893)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1698)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1699)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1702)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1703)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1706)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1707)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1710)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1711)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:50:31
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:383)
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:888)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1595)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_2' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_1' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_1' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_0' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] 'ones_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:889)
+[EFX-0010 VERI-ERROR] 'ones_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:893)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1698)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1699)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1702)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1703)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1706)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1707)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1710)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1711)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:50:59
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:887)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1594)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_2' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:841)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_1' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:841)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:841)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_1' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_0' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] 'ones_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:888)
+[EFX-0010 VERI-ERROR] 'ones_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:892)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1697)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1698)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1701)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1702)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1705)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1706)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1709)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1710)
+[EFX-0010 VERI-ERROR] 'stable_border_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1717)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:51:53
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_2' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_1' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_1' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:844)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_0' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:844)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:844)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1697)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1698)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1701)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1702)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1705)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1706)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1709)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1710)
+[EFX-0010 VERI-ERROR] 'stable_border_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1717)
+[EFX-0010 VERI-ERROR] 'stable_border_y_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1718)
+[EFX-0010 VERI-ERROR] 'stable_border_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1721)
+[EFX-0010 VERI-ERROR] 'stable_border_y_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1722)
+[EFX-0010 VERI-ERROR] 'stable_border_y_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1725)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:52:47
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1699)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1700)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1703)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1704)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1707)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1708)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1711)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1712)
+[EFX-0010 VERI-ERROR] 'stable_border_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1719)
+[EFX-0010 VERI-ERROR] 'stable_border_y_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1720)
+[EFX-0010 VERI-ERROR] 'stable_border_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1723)
+[EFX-0010 VERI-ERROR] 'stable_border_y_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1724)
+[EFX-0010 VERI-ERROR] 'stable_border_y_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1727)
+[EFX-0010 VERI-ERROR] 'stable_border_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1728)
+[EFX-0010 VERI-ERROR] 'stable_border_y_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1731)
+[EFX-0010 VERI-ERROR] 'stable_border_x_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1732)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1897)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:54:03
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'face_detected_0' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1467)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1643)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:56:50
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'face_detected_0' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1470)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1648)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:57:10
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'front_face_confidence_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1464)
+[EFX-0010 VERI-ERROR] 'front_face_confidence_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1466)
+[EFX-0010 VERI-ERROR] 'front_face_confidence_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1468)
+[EFX-0010 VERI-ERROR] 'front_face_confidence_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1470)
+[EFX-0010 VERI-ERROR] 'face_detected_front_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1472)
+[EFX-0010 VERI-ERROR] 'side_face_confidence_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1475)
+[EFX-0010 VERI-ERROR] 'side_face_confidence_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1478)
+[EFX-0010 VERI-ERROR] 'side_face_confidence_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1480)
+[EFX-0010 VERI-ERROR] 'side_face_confidence_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1482)
+[EFX-0010 VERI-ERROR] 'face_detected_side_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1484)
+[EFX-0010 VERI-ERROR] 'face_detected_front_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1487)
+[EFX-0010 VERI-ERROR] 'front_face_confidence_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1516)
+[EFX-0010 VERI-ERROR] 'front_face_confidence_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1518)
+[EFX-0010 VERI-ERROR] 'front_face_confidence_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1520)
+[EFX-0010 VERI-ERROR] 'front_face_confidence_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1522)
+[EFX-0010 VERI-ERROR] 'face_detected_front_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1524)
+[EFX-0010 VERI-ERROR] 'side_face_confidence_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1527)
+[EFX-0010 VERI-ERROR] 'side_face_confidence_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1530)
+[EFX-0010 VERI-ERROR] 'side_face_confidence_3' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1532)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:57:59
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'face_detected_0' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1574)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1752)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:21:10
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '}' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1531)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1564)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1564)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1773)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1773)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1868)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1868)
+[EFX-0010 VERI-ERROR] syntax error near 'endmodule' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2025)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'endmodule' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2025)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:22:43
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1564)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1564)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1773)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1773)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1868)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1868)
+[EFX-0010 VERI-ERROR] syntax error near 'endmodule' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2025)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'endmodule' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2025)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:28:38
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1564)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1564)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1773)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1773)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1868)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1868)
+[EFX-0010 VERI-ERROR] syntax error near 'endmodule' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2025)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'endmodule' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2025)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:32:36
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1564)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1564)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1773)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1773)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1868)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1868)
+[EFX-0010 VERI-ERROR] syntax error near 'endmodule' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2025)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'endmodule' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2025)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:32:41
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'face_count[2]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1561)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1770)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:33:29
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'face_count[2]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1561)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1770)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:33:45
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'face_detected_0' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1574)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1752)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:35:37
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:383)
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:888)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1595)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_2' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_1' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_1' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_0' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] 'ones_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:889)
+[EFX-0010 VERI-ERROR] 'ones_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:893)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1698)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1699)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1702)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1703)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1706)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1707)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1710)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1711)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:35:48
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:383)
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:888)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1595)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_2' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_1' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_1' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_0' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] 'ones_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:889)
+[EFX-0010 VERI-ERROR] 'ones_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:893)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1698)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1699)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1702)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1703)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1706)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1707)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1710)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1711)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:36:09
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:383)
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:888)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1595)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_2' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_1' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:842)
+[EFX-0010 VERI-ERROR] cannot assign to memory 'y_line_buffer_lbp_1' directly (VERI-1006) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] cannot access memory 'y_line_buffer_lbp_0' directly (VERI-1002) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] unpacked value/target cannot be used in an assignment (VERI-1644) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:843)
+[EFX-0010 VERI-ERROR] 'ones_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:889)
+[EFX-0010 VERI-ERROR] 'ones_count' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:893)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1698)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1699)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1702)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1703)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1706)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1707)
+[EFX-0010 VERI-ERROR] 'stable_border_y_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1710)
+[EFX-0010 VERI-ERROR] 'stable_border_x_2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1711)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:36:22
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'width1' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:678)
+[EFX-0010 VERI-ERROR] 'height1' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:679)
+[EFX-0010 VERI-ERROR] 'width2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:680)
+[EFX-0010 VERI-ERROR] 'height2' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:681)
+[EFX-0010 VERI-ERROR] 'width1' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:683)
+[EFX-0010 VERI-ERROR] 'height1' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:684)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1682)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:36:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:48:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:53:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:59:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:07:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:12:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:18:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:34:48
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'face_id_0[3]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:668)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1673)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:42:37
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'prev_face_detected_0' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:661)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1673)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:43:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:44:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:49:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:05:22
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1468)
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1469)
+[EFX-0010 VERI-ERROR] 'best_distance' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1471)
+[EFX-0010 VERI-ERROR] 'current_distance' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1477)
+[EFX-0010 VERI-ERROR] 'current_distance' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1484)
+[EFX-0010 VERI-ERROR] 'best_distance' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1487)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1874)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:06:10
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'face_id_0[3]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:727)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1580)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:07:04
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'next_face_id[3]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:726)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1581)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:08:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:16:08
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:22:12
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unresolved external task/function reference 'is_regions_mergeable' (VERI-2061) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1250)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:23:50
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unresolved external task/function reference 'is_regions_mergeable' (VERI-2061) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1250)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:24:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:50:03
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:55:11
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (E:\mygit\Face_Detection\example_top.v:1430)
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (E:\mygit\Face_Detection\example_top.v:1431)
+[EFX-0010 VERI-ERROR] 'best_distance' is not declared (VERI-1128) (E:\mygit\Face_Detection\example_top.v:1433)
+[EFX-0010 VERI-ERROR] 'current_distance' is not declared (VERI-1128) (E:\mygit\Face_Detection\example_top.v:1439)
+[EFX-0010 VERI-ERROR] 'current_distance' is not declared (VERI-1128) (E:\mygit\Face_Detection\example_top.v:1446)
+[EFX-0010 VERI-ERROR] 'best_distance' is not declared (VERI-1128) (E:\mygit\Face_Detection\example_top.v:1449)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\example_top.v:1818)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:56:23
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (E:\mygit\Face_Detection\example_top.v:1430)
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (E:\mygit\Face_Detection\example_top.v:1431)
+[EFX-0010 VERI-ERROR] 'best_distance' is not declared (VERI-1128) (E:\mygit\Face_Detection\example_top.v:1433)
+[EFX-0010 VERI-ERROR] 'current_distance' is not declared (VERI-1128) (E:\mygit\Face_Detection\example_top.v:1439)
+[EFX-0010 VERI-ERROR] 'current_distance' is not declared (VERI-1128) (E:\mygit\Face_Detection\example_top.v:1446)
+[EFX-0010 VERI-ERROR] 'best_distance' is not declared (VERI-1128) (E:\mygit\Face_Detection\example_top.v:1449)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\example_top.v:1818)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 20:56:42
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 21:22:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 21:30:51
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'id_stability_counter_0[3]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:870)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1925)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 21:31:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 21:57:31
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] function must have at least one input (VERI-1192) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:446)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2242)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 21:59:48
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'find_oldest_lost_id' requires 4 arguments (VERI-1182) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:440)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2246)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:01:28
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] function must have at least one input (VERI-1192) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:345)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1779)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1869)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1951)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2034)
+[EFX-0010 VERI-ERROR] 'get_available_id' is not a task or block (VERI-1127) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:355)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2532)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:03:07
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] function must have at least one input (VERI-1192) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:345)
+[EFX-0010 VERI-ERROR] 'get_available_id' is not a task or block (VERI-1127) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:355)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2531)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:10:14
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] function must have at least one input (VERI-1192) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:344)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2532)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:23:15
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1829)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1829)
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1993)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1993)
+[EFX-0010 VERI-ERROR] syntax error near 'end' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2119)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'end' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2119)
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2125)
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2135)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2144)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2145)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2146)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2147)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2150)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2153)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2154)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2155)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2156)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2159)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2162)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:25:06
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1829)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1829)
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1993)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1993)
+[EFX-0010 VERI-ERROR] syntax error near 'end' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2119)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'end' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2119)
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2125)
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2135)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2144)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2145)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2146)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2147)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2150)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2153)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2154)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2155)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2156)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2159)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2162)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:28:11
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'get_available_id' requires 1 arguments (VERI-1182) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1802)
+[EFX-0010 VERI-ERROR] 'get_available_id' requires 1 arguments (VERI-1182) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1888)
+[EFX-0010 VERI-ERROR] 'get_available_id' requires 1 arguments (VERI-1182) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1968)
+[EFX-0010 VERI-ERROR] 'get_available_id' requires 1 arguments (VERI-1182) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2049)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2536)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:29:23
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'release_id' is not a task (VERI-1126) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1835)
+[EFX-0010 VERI-ERROR] 'release_id' is not a task (VERI-1126) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1916)
+[EFX-0010 VERI-ERROR] 'release_id' is not a task (VERI-1126) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1996)
+[EFX-0010 VERI-ERROR] 'release_id' is not a task (VERI-1126) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2077)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:31:04
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] mixed blocking and non-blocking assignments on 'id_occupied' is not supported (VERI-1070) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:361)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:33:25
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] mixed blocking and non-blocking assignments on 'id_occupied' is not supported (VERI-1070) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:361)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:34:05
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] mixed blocking and non-blocking assignments on 'id_occupied' is not supported (VERI-1070) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:361)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:34:27
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'id_stability_counter_0[3]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1122)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2224)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:35:25
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'id_stability_counter_0[3]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2220)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2320)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:36:07
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'id_protection_counter_2[4]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1118)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2224)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:37:15
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'id_protection_counter_0[4]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1112)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2226)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:37:55
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'id_protection_counter_0[4]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1112)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2226)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 23:03:23
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'name' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 23:03:41
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'id_protection_counter_0[4]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1128)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2241)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 23:04:43
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'id_protection_counter_0[4]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1126)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2243)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 23:26:55
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'id_protection_counter_0[4]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1126)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2243)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 23:28:17
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unexpected non-printable character with the hex value '0xe4' (VERI-2607) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1)
+[EFX-0010 VERI-ERROR] missing compiler directive (VERI-1068) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1)
+[EFX-0010 VERI-ERROR] missing compiler directive (VERI-1068) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:3)
+[EFX-0010 VERI-ERROR] syntax error near 'x_pos' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2408)
+[EFX-0010 VERI-ERROR] syntax error near ')' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2409)
+[EFX-0010 VERI-ERROR] syntax error near ')' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2411)
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2413)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2413)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2572)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 23:28:50
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unexpected non-printable character with the hex value '0xe4' (VERI-2607) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1)
+[EFX-0010 VERI-ERROR] missing compiler directive (VERI-1068) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1)
+[EFX-0010 VERI-ERROR] missing compiler directive (VERI-1068) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:3)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2572)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 23:29:11
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'set_protection_req_0' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1142)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2257)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 23:53:26
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unexpected non-printable character with the hex value '0xef' (VERI-2607) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2584)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 23:53:46
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'set_protection_0' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1157)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2272)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 23:58:15
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'set_protection_0' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1157)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2272)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 23:58:45
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'set_protection_0' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1157)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2272)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 23:59:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 00:04:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 00:04:41
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 20:43:47
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'begin' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:800)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'begin' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:800)
+[EFX-0010 VERI-ERROR] syntax error near ';' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:801)
+[EFX-0010 VERI-ERROR] syntax error near ';' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:802)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2579)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 20:44:05
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 20:49:32
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'begin' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:802)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'begin' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:802)
+[EFX-0010 VERI-ERROR] syntax error near ';' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:803)
+[EFX-0010 VERI-ERROR] syntax error near ';' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:804)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2581)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 20:51:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 21:01:18
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:370)
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:380)
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:412)
+[EFX-0010 VERI-ERROR] 'get_next_rotating_id' is not a task or block (VERI-1127) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:413)
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:422)
+[EFX-0010 VERI-ERROR] 'get_next_rotating_id' is not a task or block (VERI-1127) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:423)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2647)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 21:08:05
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:370)
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:380)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2651)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 21:10:54
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] non-constant loop count limit 200 exceeded (VERI-2568) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:411)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 21:12:09
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] non-constant loop count limit 200 exceeded (VERI-2568) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:411)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 21:14:53
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:415)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2647)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 21:15:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 21:21:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 21:26:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 21:32:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 21:40:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 21:50:08
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 21:57:18
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 22:04:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 22:05:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 22:10:05
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 22:28:03
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 22:36:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 22:56:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 23:44:10
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1009)
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2004)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2004)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2121)
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:769)
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:770)
+[EFX-0010 VERI-ERROR] 'candidate_id' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1915)
+[EFX-0010 VERI-ERROR] 'candidate_id' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2061)
+[EFX-0010 VERI-ERROR] 'candidate_id' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2065)
+[EFX-0010 VERI-ERROR] 'candidate_id' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2066)
+[EFX-0010 VERI-ERROR] 'candidate_id' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2070)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Stable_ID' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2403)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 23:45:14
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1009)
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2004)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2004)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2121)
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:769)
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:770)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Stable_ID' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2403)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 23:46:16
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1012)
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2005)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2005)
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:772)
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:773)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Stable_ID' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2402)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 23:46:40
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1012)
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2005)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2005)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Stable_ID' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2402)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 23:54:00
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2004)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2004)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Stable_ID' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2401)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 23:56:40
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'Face_Detection_Multi_Face_Filtered' (VERI-1063) (E:\mygit\Face_Detection\example_top.v:1267)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 23:57:22
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2004)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2004)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2401)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 23:57:51
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'Face_Detection_Multi_Face_Filtered' (VERI-1063) (E:\mygit\Face_Detection\example_top.v:1267)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 23:58:22
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'id_stability_counter_0[4]' is constantly driven from multiple places (VDB-1000) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1418)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2202)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 04, 2025 23:59:21
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1002)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1787)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1873)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1966)
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:762)
+[EFX-0010 VERI-ERROR] functions cannot contain non-blocking assignments (VERI-1224) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:763)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Stable_ID' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2248)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 05, 2025 00:00:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 06, 2025 21:28:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 06, 2025 21:44:30
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] function must have at least one input (VERI-1192) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:241)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1254)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 06, 2025 21:56:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 06, 2025 22:35:41
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 06, 2025 22:44:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 06, 2025 23:24:08
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 03:14:56
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'SKIN_THRESHOLD' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:1926)
+[EFX-0010 VERI-ERROR] 'SKIN_THRESHOLD' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2023)
+[EFX-0010 VERI-ERROR] 'SKIN_THRESHOLD' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2114)
+[EFX-0010 VERI-ERROR] 'SKIN_THRESHOLD' is not declared (VERI-1128) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2204)
+[EFX-0010 VERI-ERROR] module 'Face_Detection_Multi_Face_Filtered' is ignored due to previous errors (VERI-1072) (E:\mygit\Face_Detection\src\Face_Detection\Face_Detection_Multi_Face.v:2799)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 03:17:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 07, 2025 03:23:47
+///////////////////////////////////
+

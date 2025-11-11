@@ -1,186 +1,186 @@
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:14] No valid object(s) found for 'dsi_refclk_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:14] No valid pin(s) found for clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:14] Unable to run 'create_clock' constraint due to warnings found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:24] No valid object(s) found for 'clk_pixel_2x'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:24] No valid pin(s) found for clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:24] Unable to run 'create_clock' constraint due to warnings found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:29] No valid object(s) found for 'clk_54m'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:29] No valid pin(s) found for clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:29] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:14] No valid object(s) found for 'dsi_refclk_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:14] No valid pin(s) found for clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:14] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:24] No valid object(s) found for 'clk_pixel_2x'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:24] No valid pin(s) found for clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:24] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:29] No valid object(s) found for 'clk_54m'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:29] No valid pin(s) found for clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:29] Unable to run 'create_clock' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:33] No valid pin(s) found for clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:33] Unable to run 'create_clock' constraint due to warnings found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:35] set_clock_groups: Defaulting to -exclusive since none of the required option was specified
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:33] No valid pin(s) found for clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:33] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:35] set_clock_groups: Defaulting to -exclusive since none of the required option was specified
 WARNING  : No clocks matched 'csi_rxc_i'
 WARNING  : No clocks matched 'csi_rxc_i'
 WARNING  : No ports matched 'i_dqs_n_lo[0]'
 WARNING  : No ports matched 'i_dqs_n_hi[0]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:341] set_input_delay: No valid input port(s) found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:341] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:341] set_input_delay: No valid input port(s) found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:341] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'i_dqs_n_lo[0]'
 WARNING  : No ports matched 'i_dqs_n_hi[0]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:342] set_input_delay: No valid input port(s) found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:342] Unable to run 'set_input_delay' constraint due to warnings found
-WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:342] set_input_delay: No valid input port(s) found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:342] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'i_dqs_n_hi[1]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:347] set_input_delay: No valid input port(s) found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:347] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:347] set_input_delay: No valid input port(s) found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:347] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'i_dqs_n_hi[1]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:348] set_input_delay: No valid input port(s) found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:348] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:348] set_input_delay: No valid input port(s) found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:348] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
 WARNING  : No ports matched 'csi_rxd0_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:576] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:576] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:576] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:576] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:576] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:576] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
 WARNING  : No ports matched 'csi_rxd0_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:577] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:577] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:577] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:577] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:577] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:577] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:578] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:578] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:578] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:578] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:578] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:578] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:579] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:579] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:579] Unable to run 'set_output_delay' constraint due to warnings found
-WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
-WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:580] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:580] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:580] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:579] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:579] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:579] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
 WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:581] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:581] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:581] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:580] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:580] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:580] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:581] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:581] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:581] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
 WARNING  : No ports matched 'csi_rxd0_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:582] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:582] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:582] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:582] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:582] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:582] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
 WARNING  : No ports matched 'csi_rxd0_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:583] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:583] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:583] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:583] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:583] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:583] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
 WARNING  : No ports matched 'csi_rxd1_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:584] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:584] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:584] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:584] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:584] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:584] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
 WARNING  : No ports matched 'csi_rxd1_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:585] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:585] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:585] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:585] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:585] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:585] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:586] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:586] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:586] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:586] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:586] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:586] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:587] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:587] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:587] Unable to run 'set_output_delay' constraint due to warnings found
-WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
-WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:588] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:588] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:588] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:587] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:587] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:587] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
 WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:589] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:589] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:589] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:588] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:588] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:588] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:589] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:589] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:589] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
 WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:590] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:590] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:590] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:590] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:590] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:590] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
 WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:591] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:591] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:591] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:591] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:591] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:591] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
 WARNING  : No ports matched 'csi_rxd2_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:592] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:592] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:592] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:592] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:592] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:592] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
 WARNING  : No ports matched 'csi_rxd2_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:593] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:593] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:593] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:593] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:593] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:593] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:594] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:594] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:594] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:594] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:594] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:594] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:595] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:595] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:595] Unable to run 'set_output_delay' constraint due to warnings found
-WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
-WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:596] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:596] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:596] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:595] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:595] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:595] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
 WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:597] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:597] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:597] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:596] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:596] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:596] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:597] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:597] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:597] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
 WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:598] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:598] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:598] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:598] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:598] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:598] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
 WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:599] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:599] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:599] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:599] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:599] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:599] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
 WARNING  : No ports matched 'csi_rxd3_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:600] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:600] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:600] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:600] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:600] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:600] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
 WARNING  : No ports matched 'csi_rxd3_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:601] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:601] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:601] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:601] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:601] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:601] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:602] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:602] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:602] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:602] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:602] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:602] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:603] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:603] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:603] Unable to run 'set_output_delay' constraint due to warnings found
-WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
-WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:604] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:604] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:604] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:603] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:603] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:603] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
 WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:605] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:605] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:605] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:604] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:604] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:604] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:605] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:605] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:605] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
 WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:606] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:606] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:606] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:606] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:606] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:606] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
 WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:607] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:607] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:607] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:607] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:607] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:607] Unable to run 'set_input_delay' constraint due to warnings found
 INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 INFO     : Router Setup
 INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -189,382 +189,423 @@ INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 INFO     : Route Circuit with 32 threads
 INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 INFO     : Beneficial skew enabled! Optimizing clock skews ... 
-INFO     : Non-legalized beneficial skew improved geomean CPD by 0.00% (from 3505ps to 3505ps)
-INFO     : CSS improved CPD of clock tdqss_clk by 0.00% (from 1952ps to 1952ps)
-INFO     : CSS improved CPD of clock core_clk by 0.00% (from 4203ps to 4203ps)
-INFO     : CSS improved CPD of clock tac_clk by 0.64% (from 1884ps to 1872ps)
-INFO     : CSS improved CPD of clock twd_clk by 0.00% (from 1943ps to 1943ps)
-INFO     : CSS improved CPD of clock clk_sys by 0.00% (from 6062ps to 6062ps)
-INFO     : CSS improved CPD of clock clk_pixel by 0.00% (from 11826ps to 11826ps)
-INFO     : CSS improved CPD of clock cmos_pclk by 0.00% (from 3019ps to 3019ps)
-INFO     : Discretized beneficial skew improved geomean CPD by 0.11% (from 3505ps to 3501ps in 4 iterations and 0.3 sec)
+INFO     : Non-legalized beneficial skew improved geomean CPD by 2.18% (from 4495ps to 4397ps)
+INFO     : CSS improved CPD of clock tdqss_clk by 0.00% (from 2353ps to 2353ps)
+INFO     : CSS improved CPD of clock core_clk by 0.00% (from 4530ps to 4530ps)
+INFO     : CSS improved CPD of clock tac_clk by 0.00% (from 2145ps to 2145ps)
+INFO     : CSS improved CPD of clock twd_clk by 9.61% (from 2571ps to 2324ps)
+INFO     : CSS improved CPD of clock clk_sys by 0.00% (from 5610ps to 5610ps)
+INFO     : CSS improved CPD of clock clk_pixel by 2.40% (from 34411ps to 33586ps)
+INFO     : CSS improved CPD of clock cmos_pclk by 0.00% (from 3271ps to 3271ps)
+INFO     : Discretized beneficial skew improved geomean CPD by 1.78% (from 4495ps to 4415ps in 6 iterations and 0.6 sec)
 INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 INFO     : Overridding delay budgets for 404 synchronizer-related pins
 
-INFO     : Iter  1: overlap=26133   heapops=2790368    (0%) cpd=236   frr=1.00  msec=1302
-INFO     : [Setup Delay Budgets | 249.7 ms]
+INFO     : Iter  1: overlap=74527   heapops=6772699    (0%) cpd=33586 frr=1.00  msec=3269
+INFO     : [Setup Delay Budgets | 876.8 ms]
 INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 INFO     : Hold Fixing
 INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-INFO     : Total min wire delay:   4059345
-INFO     : Hold fix wire delay:        389
-INFO     : Hold fix delay ratio:     0.01%
-INFO     : Pins requiring hold fix:  0.01%
+INFO     : Total min wire delay:   9527946
+INFO     : Hold fix wire delay:        377
+INFO     : Hold fix delay ratio:     0.00%
+INFO     : Pins requiring hold fix:  0.02%
 INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-INFO     : Iter  2: overlap=11776   heapops=2315193    (30%) cpd=236   frr=1.00  msec=537
-INFO     : Iter  3: overlap=7688    heapops=1918211    (45%) cpd=236   frr=1.00  msec=384
-INFO     : Iter  4: overlap=5117    heapops=1567209    (56%) cpd=236   frr=1.00  msec=304
-INFO     : Iter  5: overlap=3121    heapops=1260955    (65%) cpd=236   frr=1.00  msec=302
-INFO     : Iter  6: overlap=1750    heapops=888995     (74%) cpd=236   frr=1.00  msec=214
-INFO     : Iter  7: overlap=1042    heapops=597034     (79%) cpd=236   frr=1.00  msec=180
-INFO     : Iter  8: overlap=548     heapops=381094     (84%) cpd=236   frr=1.00  msec=130
-INFO     : Iter  9: overlap=271     heapops=199720     (86%) cpd=236   frr=1.00  msec=101
+INFO     : Iter  2: overlap=45520   heapops=6098359    (17%) cpd=33369 frr=0.99  msec=1583
+INFO     : Iter  3: overlap=37052   heapops=5705797    (26%) cpd=33378 frr=0.99  msec=1576
+INFO     : Iter  4: overlap=30485   heapops=5404369    (33%) cpd=33372 frr=0.99  msec=1522
+INFO     : Iter  5: overlap=25198   heapops=5073608    (38%) cpd=33387 frr=0.99  msec=1507
+INFO     : Iter  6: overlap=20348   heapops=4598619    (43%) cpd=33393 frr=0.99  msec=1309
+INFO     : Iter  7: overlap=16970   heapops=4037319    (49%) cpd=33403 frr=0.99  msec=1170
+INFO     : Iter  8: overlap=14378   heapops=3598514    (53%) cpd=33395 frr=0.99  msec=1109
+INFO     : Iter  9: overlap=12515   heapops=3164118    (56%) cpd=33405 frr=0.99  msec=992
+INFO     : Iter 10: overlap=10982   heapops=2859835    (59%) cpd=33401 frr=0.99  msec=919
+INFO     : Iter 11: overlap=9791    heapops=2584507    (61%) cpd=33429 frr=1.00  msec=821
+INFO     : Iter 12: overlap=8581    heapops=2630205    (62%) cpd=33455 frr=1.00  msec=820
+INFO     : Iter 13: overlap=7884    heapops=2349827    (63%) cpd=33866 frr=1.01  msec=764
+INFO     : Iter 14: overlap=6108    heapops=2727982    (62%) cpd=35142 frr=1.05  msec=857
+INFO     : Iter 15: overlap=4729    heapops=2518627    (64%) cpd=36172 frr=1.08  msec=800
+INFO     : Iter 16: overlap=3145    heapops=2752791    (65%) cpd=36155 frr=1.08  msec=939
+INFO     : Iter 17: overlap=2962    heapops=2768783    (66%) cpd=36824 frr=1.10  msec=1174
+INFO     : Iter 18: overlap=1718    heapops=2253835    (67%) cpd=36595 frr=1.09  msec=768
+INFO     : Iter 19: overlap=2166    heapops=1962196    (68%) cpd=37209 frr=1.11  msec=600
+INFO     : Iter 20: overlap=1071    heapops=1746385    (68%) cpd=37561 frr=1.12  msec=493
+INFO     : Iter 21: overlap=899     heapops=1812434    (69%) cpd=36958 frr=1.10  msec=623
+INFO     : Iter 22: overlap=717     heapops=1748749    (69%) cpd=36998 frr=1.10  msec=568
+INFO     : Iter 23: overlap=500     heapops=1475395    (69%) cpd=37077 frr=1.10  msec=405
+INFO     : Iter 24: overlap=409     heapops=1606762    (69%) cpd=36886 frr=1.10  msec=520
+INFO     : Iter 25: overlap=297     heapops=1502630    (70%) cpd=36839 frr=1.10  msec=460
 INFO     : [Rebuild Parallel Routing Scheduler]
-INFO     : Iter 10: overlap=166     heapops=160750     (87%) cpd=236   frr=1.00  msec=130
-INFO     : Iter 11: overlap=102     heapops=170300     (88%) cpd=236   frr=1.00  msec=111
-INFO     : Iter 12: overlap=69      heapops=111196     (88%) cpd=236   frr=1.00  msec=88
-INFO     : Iter 13: overlap=39      heapops=83263      (88%) cpd=236   frr=1.00  msec=80
-INFO     : Iter 14: overlap=21      heapops=77150      (88%) cpd=236   frr=1.00  msec=82
-INFO     : Iter 15: overlap=18      heapops=77424      (88%) cpd=236   frr=1.00  msec=78
-INFO     : Iter 16: overlap=9       heapops=76230      (88%) cpd=236   frr=1.00  msec=77
-INFO     : Iter 17: overlap=7       heapops=68046      (88%) cpd=236   frr=1.00  msec=81
-INFO     : Iter 18: overlap=5       heapops=67502      (88%) cpd=236   frr=1.00  msec=82
+INFO     : Iter 26: overlap=193     heapops=1613840    (70%) cpd=36917 frr=1.10  msec=724
+INFO     : Iter 27: overlap=161     heapops=1673056    (70%) cpd=36856 frr=1.10  msec=664
+INFO     : Iter 28: overlap=102     heapops=1230780    (70%) cpd=36448 frr=1.09  msec=370
+INFO     : Iter 29: overlap=246     heapops=1325004    (70%) cpd=36636 frr=1.09  msec=403
+INFO     : Iter 30: overlap=72      heapops=1232381    (70%) cpd=36596 frr=1.09  msec=417
+INFO     : Iter 31: overlap=74      heapops=1242262    (70%) cpd=36867 frr=1.10  msec=383
+INFO     : Iter 32: overlap=26      heapops=1199719    (70%) cpd=36478 frr=1.09  msec=376
+INFO     : Iter 33: overlap=40      heapops=1208404    (70%) cpd=36925 frr=1.10  msec=377
+INFO     : Iter 34: overlap=13      heapops=1194061    (70%) cpd=36480 frr=1.09  msec=358
+INFO     : Iter 35: overlap=5       heapops=1192161    (70%) cpd=36546 frr=1.09  msec=369
+INFO     : Iter 36: overlap=5       heapops=1186395    (70%) cpd=36591 frr=1.09  msec=382
+INFO     : Iter 37: overlap=3       heapops=1185796    (70%) cpd=36629 frr=1.09  msec=389
 INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 INFO     : Beneficial skew enabled! Optimizing clock skews ... 
-INFO     : Non-legalized beneficial skew improved geomean CPD by 0.00% (from 3798ps to 3798ps)
-INFO     : CSS improved CPD of clock tdqss_clk by 0.00% (from 2025ps to 2025ps)
-INFO     : CSS improved CPD of clock core_clk by 0.00% (from 4300ps to 4300ps)
-INFO     : CSS improved CPD of clock tac_clk by -2.47% (from 2022ps to 2072ps)
-INFO     : CSS improved CPD of clock twd_clk by 0.00% (from 2157ps to 2157ps)
-INFO     : CSS improved CPD of clock clk_sys by 0.00% (from 6837ps to 6837ps)
-INFO     : CSS improved CPD of clock clk_pixel by 0.00% (from 12783ps to 12783ps)
-INFO     : CSS improved CPD of clock cmos_pclk by 0.00% (from 3438ps to 3438ps)
-INFO     : Discretized beneficial skew improved geomean CPD by -0.34% (from 3798ps to 3811ps in 1 iterations and 0.3 sec)
+INFO     : Non-legalized beneficial skew improved geomean CPD by 0.00% (from 4665ps to 4665ps)
+INFO     : CSS improved CPD of clock tdqss_clk by 2.12% (from 2353ps to 2303ps)
+INFO     : CSS improved CPD of clock core_clk by 0.00% (from 4525ps to 4525ps)
+INFO     : CSS improved CPD of clock tac_clk by 3.67% (from 2264ps to 2181ps)
+INFO     : CSS improved CPD of clock twd_clk by -2.34% (from 2351ps to 2406ps)
+INFO     : CSS improved CPD of clock clk_sys by 0.00% (from 6678ps to 6678ps)
+INFO     : CSS improved CPD of clock clk_pixel by 0.00% (from 36685ps to 36685ps)
+INFO     : CSS improved CPD of clock cmos_pclk by 0.00% (from 3464ps to 3464ps)
+INFO     : Discretized beneficial skew improved geomean CPD by 0.51% (from 4665ps to 4641ps in 1 iterations and 0.8 sec)
 INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-INFO     : Iter 19: overlap=0       heapops=67838      (88%) cpd=236   frr=1.00  msec=382
+INFO     : Iter 38: overlap=0       heapops=1183875    (70%) cpd=36685 frr=1.09  msec=1121
+INFO     : Iter 39: overlap=15      heapops=1200523    (70%) cpd=36602 frr=1.09  msec=382
+INFO     : Iter 40: overlap=5       heapops=1199590    (70%) cpd=36707 frr=1.09  msec=357
+INFO     : Iter 41: overlap=1       heapops=1189553    (70%) cpd=36714 frr=1.09  msec=373
+INFO     : Iter 42: overlap=0       heapops=1188344    (70%) cpd=36714 frr=1.09  msec=391
+INFO     : Routing trace digest: 110565195039866503
 INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 INFO     : Routing Result
 INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-INFO     : Routing Succeeded in 4.99 seconds taking 19 iterations! 
+INFO     : Routing Succeeded in 34.84 seconds taking 42 iterations! 
 INFO     : 
-INFO     : First iteration critical path delay = 0.236 ns 
-INFO     : Last iteration critical path delay  = 0.236 ns (ratio = 1.00)
-INFO     : Max Routing Heap Size = 28,947
-INFO     : Routing trace written to file 'E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow/Ti60_Demo.troutingtraces' 
+INFO     : First iteration critical path delay = 33.586 ns 
+INFO     : Last iteration critical path delay  = 36.685 ns (ratio = 1.09)
+INFO     : Max Routing Heap Size = 100,001
+INFO     : Routing trace written to file 'E:/mygit/Face_Detection/outflow/Ti60_Demo.troutingtraces' 
 INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-INFO     : Routing took 11.5415 seconds.
-INFO     : 	Routing took 5.29688 seconds (approximately) in total CPU time.
-INFO     : Routing virtual memory usage: begin = 196.284 MB, end = 305.476 MB, delta = 109.192 MB
-INFO     : 	Routing peak virtual memory usage = 423.964 MB
-INFO     : Routing resident set memory usage: begin = 211.644 MB, end = 317.852 MB, delta = 106.208 MB
-INFO     : 	Routing peak resident set memory usage = 403.048 MB
+INFO     : Routing took 44.2507 seconds.
+INFO     : 	Routing took 54.6406 seconds (approximately) in total CPU time.
+INFO     : Routing virtual memory usage: begin = 268.812 MB, end = 414.104 MB, delta = 145.292 MB
+INFO     : 	Routing peak virtual memory usage = 593.68 MB
+INFO     : Routing resident set memory usage: begin = 279.404 MB, end = 426.276 MB, delta = 146.872 MB
+INFO     : 	Routing peak resident set memory usage = 559.524 MB
            ***** Beginning stage final timing analysis ... *****
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:14] No valid object(s) found for 'dsi_refclk_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:14] No valid pin(s) found for clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:14] Unable to run 'create_clock' constraint due to warnings found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:24] No valid object(s) found for 'clk_pixel_2x'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:24] No valid pin(s) found for clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:24] Unable to run 'create_clock' constraint due to warnings found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:29] No valid object(s) found for 'clk_54m'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:29] No valid pin(s) found for clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:29] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:14] No valid object(s) found for 'dsi_refclk_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:14] No valid pin(s) found for clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:14] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:24] No valid object(s) found for 'clk_pixel_2x'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:24] No valid pin(s) found for clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:24] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:29] No valid object(s) found for 'clk_54m'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:29] No valid pin(s) found for clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:29] Unable to run 'create_clock' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:33] No valid pin(s) found for clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:33] Unable to run 'create_clock' constraint due to warnings found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:35] set_clock_groups: Defaulting to -exclusive since none of the required option was specified
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:33] No valid pin(s) found for clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:33] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:35] set_clock_groups: Defaulting to -exclusive since none of the required option was specified
 WARNING  : No clocks matched 'csi_rxc_i'
 WARNING  : No clocks matched 'csi_rxc_i'
 WARNING  : No ports matched 'i_dqs_n_lo[0]'
 WARNING  : No ports matched 'i_dqs_n_hi[0]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:341] set_input_delay: No valid input port(s) found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:341] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:341] set_input_delay: No valid input port(s) found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:341] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'i_dqs_n_lo[0]'
 WARNING  : No ports matched 'i_dqs_n_hi[0]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:342] set_input_delay: No valid input port(s) found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:342] Unable to run 'set_input_delay' constraint due to warnings found
-WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:342] set_input_delay: No valid input port(s) found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:342] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'i_dqs_n_hi[1]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:347] set_input_delay: No valid input port(s) found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:347] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:347] set_input_delay: No valid input port(s) found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:347] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'i_dqs_n_hi[1]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:348] set_input_delay: No valid input port(s) found
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:348] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:348] set_input_delay: No valid input port(s) found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:348] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
 WARNING  : No ports matched 'csi_rxd0_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:576] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:576] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:576] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:576] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:576] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:576] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
 WARNING  : No ports matched 'csi_rxd0_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:577] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:577] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:577] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:577] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:577] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:577] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:578] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:578] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:578] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:578] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:578] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:578] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:579] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:579] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:579] Unable to run 'set_output_delay' constraint due to warnings found
-WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
-WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:580] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:580] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:580] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:579] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:579] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:579] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
 WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:581] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:581] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:581] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:580] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:580] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:580] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:581] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:581] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:581] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
 WARNING  : No ports matched 'csi_rxd0_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:582] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:582] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:582] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:582] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:582] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:582] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
 WARNING  : No ports matched 'csi_rxd0_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:583] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:583] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:583] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:583] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:583] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:583] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
 WARNING  : No ports matched 'csi_rxd1_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:584] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:584] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:584] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:584] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:584] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:584] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
 WARNING  : No ports matched 'csi_rxd1_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:585] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:585] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:585] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:585] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:585] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:585] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:586] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:586] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:586] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:586] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:586] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:586] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:587] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:587] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:587] Unable to run 'set_output_delay' constraint due to warnings found
-WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
-WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:588] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:588] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:588] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:587] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:587] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:587] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
 WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:589] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:589] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:589] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:588] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:588] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:588] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:589] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:589] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:589] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
 WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:590] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:590] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:590] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:590] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:590] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:590] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
 WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:591] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:591] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:591] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:591] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:591] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:591] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
 WARNING  : No ports matched 'csi_rxd2_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:592] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:592] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:592] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:592] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:592] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:592] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
 WARNING  : No ports matched 'csi_rxd2_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:593] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:593] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:593] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:593] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:593] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:593] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:594] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:594] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:594] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:594] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:594] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:594] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:595] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:595] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:595] Unable to run 'set_output_delay' constraint due to warnings found
-WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
-WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:596] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:596] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:596] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:595] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:595] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:595] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
 WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:597] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:597] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:597] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:596] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:596] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:596] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:597] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:597] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:597] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
 WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:598] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:598] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:598] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:598] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:598] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:598] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
 WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:599] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:599] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:599] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:599] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:599] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:599] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
 WARNING  : No ports matched 'csi_rxd3_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:600] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:600] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:600] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:600] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:600] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:600] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
 WARNING  : No ports matched 'csi_rxd3_fifo_rd_o'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:601] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:601] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:601] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:601] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:601] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:601] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:602] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:602] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:602] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:602] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:602] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:602] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:603] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:603] set_output_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:603] Unable to run 'set_output_delay' constraint due to warnings found
-WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
-WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:604] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:604] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:604] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:603] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:603] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:603] Unable to run 'set_output_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
 WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:605] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:605] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:605] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:604] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:604] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:604] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:605] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:605] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:605] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
 WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:606] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:606] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:606] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:606] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:606] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:606] Unable to run 'set_input_delay' constraint due to warnings found
 WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
 WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:607] No clocks matched 'csi_rxc_i'
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:607] set_input_delay: No valid clock found for -clock
-WARNING  : [SDC E:/Efinity/Ti60F225_SC1336_HDMI_Display/Ti60_Demo.pt.sdc:607] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:607] No clocks matched 'csi_rxc_i'
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:607] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC E:/mygit/Face_Detection/Ti60_Demo.pt.sdc:607] Unable to run 'set_input_delay' constraint due to warnings found
 Maximum possible analyzed clocks frequency
  Clock Name  Period (ns)  Frequency (MHz)     Edge
- tdqss_clk       2.135       468.384         (R-R)
- core_clk        4.410       226.757         (R-R)
- tac_clk         2.182       458.295         (R-R)
- twd_clk         2.267       441.112         (R-R)
- clk_sys         6.947       143.947         (R-R)
- clk_pixel      12.893        77.561         (R-R)
- cmos_pclk       7.096       140.924         (F-R)
+ tdqss_clk       2.413       414.422         (R-R)
+ core_clk        4.635       215.750         (R-R)
+ tac_clk         2.290       436.681         (R-R)
+ twd_clk         2.516       397.456         (R-R)
+ clk_sys         6.788       147.319         (R-R)
+ clk_pixel      36.795        27.178         (R-R)
+ cmos_pclk       7.148       139.899         (F-R)
 
-Geomean max period: 4.353
+Geomean max period: 5.284
 
 Setup (Max) Clock Relationship
   Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
-   tdqss_clk        tdqss_clk           2.604           0.469            (R-R)
-   tdqss_clk        core_clk            2.604           2.120            (R-R)
-   core_clk         tdqss_clk           2.604           1.388            (R-R)
-   core_clk         core_clk            5.208           0.798            (R-R)
-   core_clk         tac_clk             2.604           2.232            (R-R)
-   core_clk         twd_clk             0.541           0.305            (R-R)
-   tac_clk          core_clk            2.604           2.096            (R-R)
-   tac_clk          tac_clk             2.604           0.422            (R-R)
-   twd_clk          twd_clk             2.604           0.337            (R-R)
-   clk_sys          clk_sys            10.417           3.470            (R-R)
-   clk_pixel        clk_pixel          13.441           0.548            (R-R)
-   cmos_pclk        cmos_pclk          10.000           7.132            (R-R)
-   cmos_pclk        cmos_pclk           5.000           1.452            (F-R)
+   tdqss_clk        tdqss_clk           2.604            0.191           (R-R)
+   tdqss_clk        core_clk            2.604            2.122           (R-R)
+   core_clk         tdqss_clk           2.604            1.384           (R-R)
+   core_clk         core_clk            5.208            0.573           (R-R)
+   core_clk         tac_clk             2.604            2.249           (R-R)
+   core_clk         twd_clk             0.541            0.292           (R-R)
+   tac_clk          core_clk            2.604            2.080           (R-R)
+   tac_clk          tac_clk             2.604            0.314           (R-R)
+   twd_clk          twd_clk             2.604            0.088           (R-R)
+   clk_sys          clk_sys            10.417            3.629           (R-R)
+   clk_pixel        clk_pixel          13.441          -23.354           (R-R)
+   cmos_pclk        cmos_pclk          10.000            5.465           (R-R)
+   cmos_pclk        cmos_pclk           5.000            1.426           (F-R)
 
 Hold (Min) Clock Relationship
   Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
-   tdqss_clk        tdqss_clk           0.000           0.101            (R-R)
+   tdqss_clk        tdqss_clk           0.000           0.109            (R-R)
    tdqss_clk        core_clk            0.000           0.150            (R-R)
    core_clk         tdqss_clk           0.000           0.076            (R-R)
-   core_clk         core_clk            0.000           0.027            (R-R)
+   core_clk         core_clk            0.000           0.033            (R-R)
    core_clk         tac_clk             0.000           0.067            (R-R)
    core_clk         twd_clk            -1.883           2.016            (R-R)
-   tac_clk          core_clk            0.000           0.162            (R-R)
+   tac_clk          core_clk            0.000           0.159            (R-R)
    tac_clk          tac_clk             0.000           0.026            (R-R)
-   twd_clk          twd_clk             0.000           0.030            (R-R)
-   clk_sys          clk_sys             0.000           0.028            (R-R)
-   clk_pixel        clk_pixel           0.000           0.045            (R-R)
-   cmos_pclk        cmos_pclk           0.000           0.104            (R-R)
-   cmos_pclk        cmos_pclk          -5.000           6.284            (F-R)
+   twd_clk          twd_clk             0.000           0.071            (R-R)
+   clk_sys          clk_sys             0.000           0.031            (R-R)
+   clk_pixel        clk_pixel           0.000           0.044            (R-R)
+   cmos_pclk        cmos_pclk           0.000           0.109            (R-R)
+   cmos_pclk        cmos_pclk          -5.000           5.939            (F-R)
 
-INFO     : Write Timing Report to "E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow\Ti60_Demo.timing.rpt" ...
-INFO     : final timing analysis took 10.0584 seconds.
-INFO     : 	final timing analysis took 2.20312 seconds (approximately) in total CPU time.
-INFO     : final timing analysis virtual memory usage: begin = 348.036 MB, end = 394.556 MB, delta = 46.52 MB
-INFO     : 	final timing analysis peak virtual memory usage = 423.964 MB
-INFO     : final timing analysis resident set memory usage: begin = 359.544 MB, end = 402.536 MB, delta = 42.992 MB
-INFO     : 	final timing analysis peak resident set memory usage = 403.048 MB
+WARNING  : Clock domain between clk_pixel (rising) and clk_pixel (rising) may not meet (slack: -23.354 ns) the setup (max) timing requirement
+INFO     : Write Timing Report to "E:/mygit/Face_Detection/outflow\Ti60_Demo.timing.rpt" ...
+INFO     : final timing analysis took 24.166 seconds.
+INFO     : 	final timing analysis took 5.04688 seconds (approximately) in total CPU time.
+INFO     : final timing analysis virtual memory usage: begin = 468.648 MB, end = 573.896 MB, delta = 105.248 MB
+INFO     : 	final timing analysis peak virtual memory usage = 593.68 MB
+INFO     : final timing analysis resident set memory usage: begin = 478.632 MB, end = 576.052 MB, delta = 97.42 MB
+INFO     : 	final timing analysis peak resident set memory usage = 577.016 MB
            ***** Ending stage final timing analysis *****
            
            ***** Beginning stage netlist pre-processing ... *****
-INFO     : Successfully Read in Verific binary Netlist dump file "E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow/Ti60_Demo.vdb".
+INFO     : Successfully Read in Verific binary Netlist dump file "E:/mygit/Face_Detection/outflow/Ti60_Demo.vdb".
 INFO     : ***** Beginning VDB Netlist Checker ... *****
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(11): Input/inout port clk_24m is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(12): Input/inout port clk_25m is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(21): Input/inout port clk_pixel_2x is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(22): Input/inout port clk_pixel_10x is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(30): Input/inout port dsi_refclk_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(31): Input/inout port dsi_byteclk_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(32): Input/inout port dsi_serclk_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(33): Input/inout port dsi_txcclk_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(60): Input/inout port clk_lvds_1x is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(61): Input/inout port clk_lvds_7x is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(62): Input/inout port clk_27m is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(63): Input/inout port clk_54m is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(97): Input/inout port i_dqs_n_hi[1] is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(98): Input/inout port i_dqs_n_lo[1] is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(121): Input/inout port csi_ctl0_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(125): Input/inout port csi_ctl1_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(129): Input/inout port csi_scl_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(133): Input/inout port csi_sda_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(136): Input/inout port csi_rxc_lp_p_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(137): Input/inout port csi_rxc_lp_n_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(140): Input/inout port csi_rxc_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(147): Input/inout port csi_rxd0_lp_p_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(148): Input/inout port csi_rxd0_lp_n_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(149): Input/inout port csi_rxd0_hs_i[7] is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(156): Input/inout port csi_rxd1_lp_n_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(157): Input/inout port csi_rxd1_lp_p_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(158): Input/inout port csi_rxd1_hs_i[7] is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(165): Input/inout port csi_rxd2_lp_p_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(166): Input/inout port csi_rxd2_lp_n_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(167): Input/inout port csi_rxd2_hs_i[7] is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(174): Input/inout port csi_rxd3_lp_p_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(175): Input/inout port csi_rxd3_lp_n_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(176): Input/inout port csi_rxd3_hs_i[7] is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(235): Input/inout port dsi_txd0_lp_p_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(236): Input/inout port dsi_txd0_lp_n_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(237): Input/inout port dsi_txd1_lp_p_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(238): Input/inout port dsi_txd1_lp_n_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(239): Input/inout port dsi_txd2_lp_p_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(240): Input/inout port dsi_txd2_lp_n_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(241): Input/inout port dsi_txd3_lp_p_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(242): Input/inout port dsi_txd3_lp_n_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(247): Input/inout port uart_rx_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(316): Input/inout port lcd_tp_sda_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(320): Input/inout port lcd_tp_scl_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(324): Input/inout port lcd_tp_int_i is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(344): Input/inout port lcd_b7_0_i[7] is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(345): Input/inout port lcd_g7_0_i[7] is unconnected and will be removed. [VDB-8003]
-WARNING  : E:\Efinity\Ti60F225_SC1336_HDMI_Display\example_top.v(346): Input/inout port lcd_r7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(11): Input/inout port clk_24m is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(12): Input/inout port clk_25m is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(21): Input/inout port clk_pixel_2x is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(22): Input/inout port clk_pixel_10x is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(30): Input/inout port dsi_refclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(31): Input/inout port dsi_byteclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(32): Input/inout port dsi_serclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(33): Input/inout port dsi_txcclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(60): Input/inout port clk_lvds_1x is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(61): Input/inout port clk_lvds_7x is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(62): Input/inout port clk_27m is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(63): Input/inout port clk_54m is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(97): Input/inout port i_dqs_n_hi[1] is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(98): Input/inout port i_dqs_n_lo[1] is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(121): Input/inout port csi_ctl0_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(125): Input/inout port csi_ctl1_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(129): Input/inout port csi_scl_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(133): Input/inout port csi_sda_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(136): Input/inout port csi_rxc_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(137): Input/inout port csi_rxc_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(140): Input/inout port csi_rxc_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(147): Input/inout port csi_rxd0_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(148): Input/inout port csi_rxd0_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(149): Input/inout port csi_rxd0_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(156): Input/inout port csi_rxd1_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(157): Input/inout port csi_rxd1_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(158): Input/inout port csi_rxd1_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(165): Input/inout port csi_rxd2_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(166): Input/inout port csi_rxd2_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(167): Input/inout port csi_rxd2_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(174): Input/inout port csi_rxd3_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(175): Input/inout port csi_rxd3_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(176): Input/inout port csi_rxd3_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(235): Input/inout port dsi_txd0_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(236): Input/inout port dsi_txd0_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(237): Input/inout port dsi_txd1_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(238): Input/inout port dsi_txd1_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(239): Input/inout port dsi_txd2_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(240): Input/inout port dsi_txd2_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(241): Input/inout port dsi_txd3_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(242): Input/inout port dsi_txd3_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(247): Input/inout port uart_rx_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(316): Input/inout port lcd_tp_sda_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(320): Input/inout port lcd_tp_scl_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(324): Input/inout port lcd_tp_int_i is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(344): Input/inout port lcd_b7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(345): Input/inout port lcd_g7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : E:\mygit\Face_Detection\example_top.v(346): Input/inout port lcd_r7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_703_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_face_detection/mult_698 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_face_detection/mult_699 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_face_detection/mult_701 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_face_detection/mult_704 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_1625_pp_1x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_face_detection/mult_708 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_face_detection/mult_710 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_2606_pp_1x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_1625_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_1632_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_2599_pp_1x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_703_pp_1x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_2599_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_2606_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_3573_pp_1x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_4547_pp_1x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_3573_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_3580_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_4547_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_4554_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_4554_pp_1x0 is permanently disabled [VDB-8002]
 WARNING  : CE port of EFX_DSP48 instance mult_185 is permanently disabled [VDB-8002]
-WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_58_pp_0x0 is permanently disabled [VDB-8002]
-WARNING  : CE port of EFX_DSP24 instance u_face_detection/mult_53 is permanently disabled [VDB-8002]
-WARNING  : CE port of EFX_DSP24 instance u_face_detection/mult_54 is permanently disabled [VDB-8002]
-WARNING  : CE port of EFX_DSP24 instance u_face_detection/mult_56 is permanently disabled [VDB-8002]
-WARNING  : CE port of EFX_DSP24 instance u_face_detection/mult_59 is permanently disabled [VDB-8002]
-WARNING  : CE port of EFX_DSP24 instance u_face_detection/mult_63 is permanently disabled [VDB-8002]
-WARNING  : CE port of EFX_DSP24 instance u_face_detection/mult_65 is permanently disabled [VDB-8002]
-WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_58_pp_1x0 is permanently disabled [VDB-8002]
-WARNING  : Found 108 warnings in the post-synthesis netlist.
-INFO     : VDB Netlist Checker took 0.0204845 seconds.
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_3580_pp_1x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_face_detection/mult_1632_pp_1x0 is permanently disabled [VDB-8002]
+WARNING  : Found 124 warnings in the post-synthesis netlist.
+INFO     : VDB Netlist Checker took 0.0530427 seconds.
 INFO     : 	VDB Netlist Checker took 0 seconds (approximately) in total CPU time.
-INFO     : VDB Netlist Checker virtual memory usage: begin = 364.796 MB, end = 364.932 MB, delta = 0.136 MB
-INFO     : 	VDB Netlist Checker peak virtual memory usage = 423.964 MB
-INFO     : VDB Netlist Checker resident set memory usage: begin = 378.228 MB, end = 378.356 MB, delta = 0.128 MB
-INFO     : 	VDB Netlist Checker peak resident set memory usage = 403.048 MB
+INFO     : VDB Netlist Checker virtual memory usage: begin = 466.704 MB, end = 466.704 MB, delta = 0 MB
+INFO     : 	VDB Netlist Checker peak virtual memory usage = 593.68 MB
+INFO     : VDB Netlist Checker resident set memory usage: begin = 480.148 MB, end = 480.148 MB, delta = 0 MB
+INFO     : 	VDB Netlist Checker peak resident set memory usage = 577.016 MB
 INFO     : ***** Ending VDB Netlist Checker ... *****
-INFO     : Reading core interface constraints file "E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow/Ti60_Demo.interface.csv"
-INFO     : Successfully read core interface constraints file "E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow/Ti60_Demo.interface.csv"
+INFO     : Reading core interface constraints file "E:/mygit/Face_Detection/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "E:/mygit/Face_Detection/outflow/Ti60_Demo.interface.csv"
 INFO     : Net clk_lvds_1x promoted to global due to interface constraints.
 INFO     : Net clk_pixel_10x promoted to global due to interface constraints.
 INFO     : Net clk_lvds_7x promoted to global due to interface constraints.
@@ -764,55 +805,55 @@ INFO     : Pass 1: Swept away 0 blocks with no fanout.
 INFO     : Swept away 0 nets and 92 blocks in total.
 INFO     : Removed 0 LUT buffers
 INFO     : Sweept away 92 nodes
-INFO     : Successfully created VPR logical netlist from Verific binary DataBase file "E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow/Ti60_Demo.vdb".
-INFO     : Netlist pre-processing took 0.150354 seconds.
-INFO     : 	Netlist pre-processing took 0 seconds (approximately) in total CPU time.
-INFO     : Netlist pre-processing virtual memory usage: begin = 345.636 MB, end = 380.484 MB, delta = 34.848 MB
-INFO     : 	Netlist pre-processing peak virtual memory usage = 423.964 MB
-INFO     : Netlist pre-processing resident set memory usage: begin = 359.024 MB, end = 393.396 MB, delta = 34.372 MB
-INFO     : 	Netlist pre-processing peak resident set memory usage = 403.048 MB
+INFO     : Successfully created VPR logical netlist from Verific binary DataBase file "E:/mygit/Face_Detection/outflow/Ti60_Demo.vdb".
+INFO     : Netlist pre-processing took 0.430339 seconds.
+INFO     : 	Netlist pre-processing took 0.0625 seconds (approximately) in total CPU time.
+INFO     : Netlist pre-processing virtual memory usage: begin = 440.136 MB, end = 496.344 MB, delta = 56.208 MB
+INFO     : 	Netlist pre-processing peak virtual memory usage = 593.68 MB
+INFO     : Netlist pre-processing resident set memory usage: begin = 453.544 MB, end = 508.568 MB, delta = 55.024 MB
+INFO     : 	Netlist pre-processing peak resident set memory usage = 577.016 MB
            ***** Ending stage netlist pre-processing *****
            
            ***** Beginning stage packed netlist loading ... *****
-INFO     : Load Global Network took 0.506056 seconds.
+INFO     : Load Global Network took 0.719386 seconds.
 INFO     : 	Load Global Network took 0.03125 seconds (approximately) in total CPU time.
-INFO     : Load Global Network virtual memory usage: begin = 380.484 MB, end = 387.452 MB, delta = 6.968 MB
-INFO     : 	Load Global Network peak virtual memory usage = 423.964 MB
-INFO     : Load Global Network resident set memory usage: begin = 393.416 MB, end = 400.676 MB, delta = 7.26 MB
-INFO     : 	Load Global Network peak resident set memory usage = 403.048 MB
+INFO     : Load Global Network virtual memory usage: begin = 496.344 MB, end = 498.976 MB, delta = 2.632 MB
+INFO     : 	Load Global Network peak virtual memory usage = 593.68 MB
+INFO     : Load Global Network resident set memory usage: begin = 508.568 MB, end = 511.26 MB, delta = 2.692 MB
+INFO     : 	Load Global Network peak resident set memory usage = 577.016 MB
 INFO     : Reading E:/Efinity/arch/.\rr_pb_hier_mapping.xml
-INFO     : Read proto netlist file E:/Efinity/Ti60F225_SC1336_HDMI_Display/work_pnr\Ti60_Demo.net_proto
-INFO     : Read proto netlist for file "E:/Efinity/Ti60F225_SC1336_HDMI_Display/work_pnr\Ti60_Demo.net_proto" took 0.011 seconds
-INFO     : Setup net and block data structure took 0.109 seconds
-INFO     : Reading core interface constraints file "E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow/Ti60_Demo.interface.csv"
-INFO     : Successfully read core interface constraints file "E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow/Ti60_Demo.interface.csv"
-INFO     : Packed netlist loading took 0.82316 seconds.
+INFO     : Read proto netlist file E:/mygit/Face_Detection/work_pnr\Ti60_Demo.net_proto
+INFO     : Read proto netlist for file "E:/mygit/Face_Detection/work_pnr\Ti60_Demo.net_proto" took 0.029 seconds
+INFO     : Setup net and block data structure took 0.298 seconds
+INFO     : Reading core interface constraints file "E:/mygit/Face_Detection/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "E:/mygit/Face_Detection/outflow/Ti60_Demo.interface.csv"
+INFO     : Packed netlist loading took 1.38433 seconds.
 INFO     : 	Packed netlist loading took 0.078125 seconds (approximately) in total CPU time.
-INFO     : Packed netlist loading virtual memory usage: begin = 380.484 MB, end = 416.18 MB, delta = 35.696 MB
-INFO     : 	Packed netlist loading peak virtual memory usage = 423.964 MB
-INFO     : Packed netlist loading resident set memory usage: begin = 393.396 MB, end = 427.272 MB, delta = 33.876 MB
-INFO     : 	Packed netlist loading peak resident set memory usage = 427.272 MB
+INFO     : Packed netlist loading virtual memory usage: begin = 496.344 MB, end = 531.8 MB, delta = 35.456 MB
+INFO     : 	Packed netlist loading peak virtual memory usage = 593.68 MB
+INFO     : Packed netlist loading resident set memory usage: begin = 508.568 MB, end = 542.236 MB, delta = 33.668 MB
+INFO     : 	Packed netlist loading peak resident set memory usage = 577.016 MB
            ***** Ending stage packed netlist loading *****
            
 INFO     : Run checks after load placement.
-INFO     : Reading core interface constraints file "E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow/Ti60_Demo.interface.csv"
-INFO     : Successfully read core interface constraints file "E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow/Ti60_Demo.interface.csv"
-INFO     : Successfully loaded placement data from "E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow/Ti60_Demo.place".
+INFO     : Reading core interface constraints file "E:/mygit/Face_Detection/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "E:/mygit/Face_Detection/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully loaded placement data from "E:/mygit/Face_Detection/outflow/Ti60_Demo.place".
            ***** Beginning stage bitstream generation ... *****
-INFO     : Reading core interface constraints file "E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow/Ti60_Demo.interface.csv"
-INFO     : Successfully read core interface constraints file "E:/Efinity/Ti60F225_SC1336_HDMI_Display/outflow/Ti60_Demo.interface.csv"
-INFO     : Finished writing bitstream file E:/Efinity/Ti60F225_SC1336_HDMI_Display/work_pnr\Ti60_Demo.lbf.
-INFO     : Bitstream generation took 1.68774 seconds.
-INFO     : 	Bitstream generation took 0.140625 seconds (approximately) in total CPU time.
-INFO     : Bitstream generation virtual memory usage: begin = 381.116 MB, end = 467.764 MB, delta = 86.648 MB
-INFO     : 	Bitstream generation peak virtual memory usage = 467.764 MB
-INFO     : Bitstream generation resident set memory usage: begin = 392.404 MB, end = 480.28 MB, delta = 87.876 MB
-INFO     : 	Bitstream generation peak resident set memory usage = 480.28 MB
+INFO     : Reading core interface constraints file "E:/mygit/Face_Detection/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "E:/mygit/Face_Detection/outflow/Ti60_Demo.interface.csv"
+INFO     : Finished writing bitstream file E:/mygit/Face_Detection/work_pnr\Ti60_Demo.lbf.
+INFO     : Bitstream generation took 2.55476 seconds.
+INFO     : 	Bitstream generation took 0.25 seconds (approximately) in total CPU time.
+INFO     : Bitstream generation virtual memory usage: begin = 497.592 MB, end = 630.888 MB, delta = 133.296 MB
+INFO     : 	Bitstream generation peak virtual memory usage = 630.888 MB
+INFO     : Bitstream generation resident set memory usage: begin = 508.224 MB, end = 642.904 MB, delta = 134.68 MB
+INFO     : 	Bitstream generation peak resident set memory usage = 642.904 MB
            ***** Ending stage bitstream generation *****
            
-INFO     : The entire flow of EFX_PNR took 59.3622 seconds.
-INFO     : 	The entire flow of EFX_PNR took 30.5781 seconds (approximately) in total CPU time.
-INFO     : The entire flow of EFX_PNR virtual memory usage: begin = 19.756 MB, end = 467.764 MB, delta = 448.008 MB
-INFO     : 	The entire flow of EFX_PNR peak virtual memory usage = 467.764 MB
-INFO     : The entire flow of EFX_PNR resident set memory usage: begin = 20.884 MB, end = 480.308 MB, delta = 459.424 MB
-INFO     : 	The entire flow of EFX_PNR peak resident set memory usage = 480.308 MB
+INFO     : The entire flow of EFX_PNR took 200.653 seconds.
+INFO     : 	The entire flow of EFX_PNR took 191.766 seconds (approximately) in total CPU time.
+INFO     : The entire flow of EFX_PNR virtual memory usage: begin = 19.812 MB, end = 630.336 MB, delta = 610.524 MB
+INFO     : 	The entire flow of EFX_PNR peak virtual memory usage = 630.888 MB
+INFO     : The entire flow of EFX_PNR resident set memory usage: begin = 20.912 MB, end = 642.38 MB, delta = 621.468 MB
+INFO     : 	The entire flow of EFX_PNR peak resident set memory usage = 642.912 MB

@@ -1168,7 +1168,7 @@ wire    [23:0]  skin_data;
     wire    [7:0]   	debug_y_value, debug_cb_value, debug_cr_value;
     wire            	debug_skin_detected;
     // 调试控制
-    reg     [2:0]   	skin_debug_mode = 3'd2;
+    reg     [3:0]   	skin_debug_mode = 4'd0;
     reg             	skin_test_mode = 1'b0; // 0: 正常模式， 1: 测试模式;  // 开始启用测试模式
 	wire 	[10:0]		debug_x_pos;
 	wire  	[10:0]		debug_y_pos;
@@ -1184,55 +1184,7 @@ wire    [23:0]  skin_data;
     parameter MIN_FACE_AREA = 3000;     // 最小人脸面积
     parameter MAX_FACE_AREA = 90000;   // 最大人脸面积
     parameter ASPECT_RATIO_MIN = 8'd6;  // 宽高比最小值 *10 (0.6)
-    parameter ASPECT_RATIO_MAX = 8'd15; // 宽高比最大值 *10 (1.5)
-
-
-// 调试模式信号
-
-		// SkinDetectionVerification u_skin_verification(  // 创建肤色检测验证模块实例
-		// 	.clk_i              (clk_pixel), 			// 输入时钟信号
-		// 	.rst_i              (~rstn_pixel), 			// 输入复位信号，取反
-		// 	.vs_i               (boundcrop_vs), 		// 输入垂直同步信号
-		// 	.hs_i               (boundcrop_hs), 		// 输入水平同步信号
-		// 	.de_i               (boundcrop_de), 		// 输入数据有效信号
-		// 	.data_i             (boundcrop_data), 		// 输入裁剪后的数据
-			
-		// 	.debug_mode_i       (skin_debug_mode), 		// 输入调试模式信号
-		// 	.test_mode_i        (skin_test_mode), 		// 输入测试模式信号
-			
-		// 	.vs_o               (skin_verify_vs), 		// 输出验证后的垂直同步信号
-		// 	.hs_o               (skin_verify_hs), 		// 输出验证后的水平同步信号
-		// 	.de_o               (skin_verify_de), 		// 输出验证后的数据有效信号
-		// 	.data_o             (skin_verify_data),		// 输出验证后的数据
-
-		// 	.debug_skin_count   (debug_skin_count), 	// 输出调试肤色计数
-		// 	.debug_y_value      (debug_y_value), 		// 输出调试Y通道值
-		// 	.debug_cb_value     (debug_cb_value), 		// 输出调试Cb通道值
-		// 	.debug_cr_value     (debug_cr_value), 		// 输出调试Cr通道值
-		// 	.debug_skin_detected(debug_skin_detected),	// 输出调试肤色检测信号
-
-		// 	.debug_x_pos		(debug_x_pos), 			// 调试X坐标
-		// 	.debug_y_pos		(debug_y_pos), 			// 调试Y坐标
-		// 	.debug_de_sync		(debug_de_sync) 		// 调试数据有效信号同步
-		// );
-
-		Face_Detection_Haar_Lite skin_detection_single(  // 创建肤色检测验证模块实例
-			.clk_i              (clk_pixel), 			// 输入时钟信号
-			.rst_i              (~rstn_pixel), 			// 输入复位信号，取反
-			.vs_i               (boundcrop_vs), 		// 输入垂直同步信号
-			.hs_i               (boundcrop_hs), 		// 输入水平同步信号
-			.de_i               (boundcrop_de), 		// 输入数据有效信号
-			.data_i             (boundcrop_data), 		// 输入裁剪后的数据
-			
-			.debug_mode_i       (skin_debug_mode), 		// 输入调试模式信号
-			.test_mode_i        (skin_test_mode), 		// 输入测试模式信号
-			
-			.vs_o               (skin_verify_vs), 		// 输出验证后的垂直同步信号
-			.hs_o               (skin_verify_hs), 		// 输出验证后的水平同步信号
-			.de_o               (skin_verify_de), 		// 输出验证后的数据有效信号
-			.data_o             (skin_verify_data)		// 输出验证后的数据
-		);
-
+    parameter ASPECT_RATIO_MAX = 8'd17; // 宽高比最大值 *10 (1.5)
 
 Face_Detection_Multi_Face_Filtered u_face_detection (
 	.clk_i              (clk_pixel),               // 输入时钟信号

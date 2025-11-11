@@ -1,7 +1,7 @@
 
 Efinix FPGA Placement and Routing.
 Version: 2025.1.110 
-Date: Sat Oct 25 20:06:26 2025
+Date: Fri Nov  7 03:27:26 2025
 
 Copyright (C) 2013 - 2025 Efinix, Inc. All rights reserved.
  
@@ -45,27 +45,27 @@ Regional Clocks (RBUF): 0 / 32 (0.00%)
 	RBUF: Core: 0 / 16 (0.00%)
 	RBUF: Periphery: 0 / 8 (0.00%)
 	RBUF: Multi-Region: 0 / 8 (0.00%)
-XLRs: 12097 / 60800 (19.90%)
-	XLRs needed for Logic: 6079 / 60800 (10.00%)
-	XLRs needed for Logic + FF: 2082 / 60800 (3.42%)
-	XLRs needed for Adder: 1722 / 60800 (2.83%)
-	XLRs needed for Adder + FF: 193 / 60800 (0.32%)
-	XLRs needed for FF: 1528 / 60800 (2.51%)
+XLRs: 30801 / 60800 (50.66%)
+	XLRs needed for Logic: 19086 / 60800 (31.39%)
+	XLRs needed for Logic + FF: 2766 / 60800 (4.55%)
+	XLRs needed for Adder: 6522 / 60800 (10.73%)
+	XLRs needed for Adder + FF: 204 / 60800 (0.34%)
+	XLRs needed for FF: 1730 / 60800 (2.85%)
 	XLRs needed for SRL8: 493 / 14720 (3.35%)
 	XLRs needed for SRL8+FF: 0 / 14720 (0.00%)
 	XLRs needed for Routing: 0 / 60800 (0.00%)
 Memory Blocks: 50 / 256 (19.53%)
-DSP Blocks: 7 / 160 (4.38%)
+DSP Blocks: 43 / 160 (26.88%)
 ---------- Resource Summary (end) ----------
 
 
 ---------- DSP Packer Summary (begin) ----------
 
-	DSP48 blocks required to legally pack design: 7
+	DSP48 blocks required to legally pack design: 43
 	DSP48 blocks recoverable by optimizing:
 		-> DSP24/12 control signals & parameters: 0
-	Best case scenario DSP count after optimizing: 7
+	Best case scenario DSP count after optimizing: 43
 
 ---------- DSP Packer Summary (end) ----------
 
-Elapsed time for entire flow: 0 hours 0 minutes 59 seconds
+Elapsed time for entire flow: 0 hours 3 minutes 20 seconds
